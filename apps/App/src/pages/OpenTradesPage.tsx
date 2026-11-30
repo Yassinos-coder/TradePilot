@@ -186,7 +186,7 @@ export function OpenTradesPage() {
                       type="button"
                       onClick={() => setSide(item)}
                       className={cn(
-                        'flex h-8 cursor-pointer items-center justify-center gap-1.5 rounded-md text-sm font-semibold transition-colors',
+                        'flex h-8 cursor-pointer items-center justify-center gap-1.5 rounded-[4px] text-sm font-semibold transition-colors',
                         side !== item && 'text-content-tertiary hover:bg-surface',
                         side === item && item === 'BUY' && 'bg-positive text-white',
                         side === item && item === 'SELL' && 'bg-negative text-white',

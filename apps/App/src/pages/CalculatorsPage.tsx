@@ -233,7 +233,7 @@ function ToggleButton({ active, children, onClick }: { active: boolean; children
       type="button"
       onClick={onClick}
       className={cn(
-        'cursor-pointer rounded-lg px-3 py-2 text-xs font-semibold transition-colors',
+        'cursor-pointer rounded-[7px] px-3 py-2 text-xs font-semibold transition-colors',
         active ? 'bg-brand text-white' : 'bg-surface-muted text-content-secondary hover:text-content-primary',
       )}
     >
@@ -289,7 +289,7 @@ function InstrumentPicker({ value, onChange }: { value: string; onChange: (symbo
               aria-selected={item.symbol === value}
               onMouseDown={(event) => event.preventDefault()}
               onClick={() => choose(item.symbol)}
-              className={cn('flex w-full cursor-pointer items-center justify-between gap-3 rounded-lg px-3 py-2 text-left hover:bg-surface-muted', item.symbol === value && 'bg-brand-subtle')}
+              className={cn('flex w-full cursor-pointer items-center justify-between gap-3 rounded-[7px] px-3 py-2 text-left hover:bg-surface-muted', item.symbol === value && 'bg-brand-subtle')}
             >
               <span><span className="font-semibold text-content-primary">{item.symbol}</span><span className="ml-2 text-xs text-content-tertiary">{item.label}</span></span>
               <span className="shrink-0 text-[11px] font-medium text-content-tertiary">{item.assetClass}</span>

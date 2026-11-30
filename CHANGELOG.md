@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.9.3] - 2026-11-30
+
+### Changed
+
+- Nested rounded corners now share one centre: menu and select items, tab triggers and segmented controls use the parent radius minus its border and padding, so the gap around them is even.
+
 ## [2.9.2] - 2026-10-07
 
 ### Changed

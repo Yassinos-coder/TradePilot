@@ -51,7 +51,7 @@ export function TimeFilter({ value, onChange }: TimeFilterProps) {
           type="button"
           onClick={() => onChange(opt.value)}
           className={cn(
-            'rounded-lg px-3 py-1.5 text-xs font-medium transition-colors',
+            'rounded-[7px] px-3 py-1.5 text-xs font-medium transition-colors',
             value === opt.value
               ? 'bg-surface text-content-primary shadow-sm'
               : 'text-content-tertiary hover:text-content-secondary',
