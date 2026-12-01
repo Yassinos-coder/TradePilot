@@ -1,6 +1,6 @@
 {
   "name": "tradepilot",
-  "version": "2.9.3",
+  "version": "2.9.4",
   "private": true,
   "packageManager": "npm@10.9.0",
   "workspaces": [
@@ -10,7 +10,8 @@
   "scripts": {
     "build": "turbo build",
     "dev": "turbo dev",
-    "typecheck": "turbo typecheck"
+    "typecheck": "turbo typecheck",
+    "check": "npm run typecheck && npm run build"
   },
   "devDependencies": {
     "rimraf": "^6.0.1",
